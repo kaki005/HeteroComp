@@ -1,6 +1,6 @@
 # HeteroComp: Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams
 
-Official implementation of "Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams", Soshi Kakio, Yasuko Matsubara, Ren Fujiwara, and Yasushi Sakurai. at [the ACM Web Conference 2026 (WWW '26)](https://www2026.thewebconf.org/).
+Official implementation of [our paper](https://dl.acm.org/doi/abs/10.1145/3774904.3792175) "Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams", Soshi Kakio, Yasuko Matsubara, Ren Fujiwara, and Yasushi Sakurai. at [the ACM Web Conference 2026 (WWW '26)](https://www2026.thewebconf.org/).
 
 ## Introduction
 - We focus on event tensor streams consisting of timestamps and categorical attributes (e.g., IP address, port number) and continuous attributes (e.g., packet length, tcp duration), and refer such relationships as "heterogeneous tensor streams".
