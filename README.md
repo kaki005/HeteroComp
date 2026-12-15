@@ -31,3 +31,23 @@ The overview of our algorithm is following:
     uv run plot_anomaly.py --config-name=edge
     uv run calc_anomalyscore.py --config-name=edge model.name=heterocomp
 ```
+
+## Citation
+If you use this code for your research, please consider citing our paper.
+```
+@inproceedings{10.1145/3774904.3792175,
+author = {Kakio, Soshi and Matsubara, Yasuko and Fujiwara, Ren and Sakurai, Yasushi},
+title = {Multi-Aspect Mining and Anomaly Detection for Heterogeneous Tensor Streams},
+year = {2026},
+isbn = {9798400723070},
+publisher = {Association for Computing Machinery},
+address = {New York, NY, USA},
+url = {https://doi.org/10.1145/3774904.3792175},
+doi = {10.1145/3774904.3792175},
+pages = {6989–7000},
+numpages = {12},
+keywords = {bayesian tensor decomposition, data stream, anomaly detection, gaussian process},
+location = {Dubai, United Arab Emirates},
+series = {WWW '26}
+}
+```
